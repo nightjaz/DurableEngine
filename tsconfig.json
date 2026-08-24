@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "baseUrl": ".",
+    "paths": {
+      "@durable-engine/core": ["packages/core/src/index.ts"],
+      "@durable-engine/sdk": ["packages/sdk/src/index.ts"],
+      "@durable-engine/postgres": ["packages/postgres/src/index.ts"],
+      "@durable-engine/executor-http": ["packages/executor-http/src/index.ts"],
+      "@durable-engine/executor-vercel": ["packages/executor-vercel/src/index.ts"],
+      "@durable-engine/executor-cloudflare": ["packages/executor-cloudflare/src/index.ts"],
+      "@durable-engine/examples": ["apps/examples/src/index.ts"]
+    },
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "types": ["node", "vitest/globals"]
+  },
+  "include": ["apps/**/*.ts", "benchmarks/**/*.ts", "packages/**/*.ts", "tests/**/*.ts", "vitest.config.ts", "eslint.config.js"]
+}

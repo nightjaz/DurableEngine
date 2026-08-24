@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/executor.ts": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/internal/executions/:executionId/run-next",
+      "destination": "/api/executor?executionId=:executionId"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: durable
+      POSTGRES_PASSWORD: durable
+      POSTGRES_DB: durable_engine
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U durable -d durable_engine"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - durable_engine_postgres:/var/lib/postgresql/data
+
+volumes:
+  durable_engine_postgres:

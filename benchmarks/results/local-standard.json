@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-24T18:08:50.496Z",
+  "profile": "standard",
+  "environment": {
+    "platform": "win32",
+    "platformRelease": "10.0.26200",
+    "architecture": "x64",
+    "cpuModel": "Intel(R) Core(TM) i7-14650HX",
+    "logicalCpuCount": 24,
+    "memoryBytes": 25380868096,
+    "nodeVersion": "v24.19.0",
+    "postgresVersion": "17.11",
+    "postgresSettings": {
+      "max_connections": "100",
+      "shared_buffers": "128MB",
+      "fsync": "on",
+      "synchronous_commit": "on"
+    },
+    "databaseUrlRedacted": "localhost:5432/durable_engine"
+  },
+  "scenarios": [
+    {
+      "kind": "task-processing",
+      "label": "workers-1",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 1,
+        "injectedFailureRate": 0,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1123.244,
+      "measuredDurationMs": 20917.352,
+      "taskThroughputPerSecond": 47.807,
+      "claimLatency": {
+        "count": 1000,
+        "minimumMs": 5.017,
+        "averageMs": 8.068,
+        "p50Ms": 8.095,
+        "p95Ms": 10.242,
+        "p99Ms": 11.613,
+        "maximumMs": 30.319
+      },
+      "recoveryLatency": {
+        "count": 0,
+        "minimumMs": null,
+        "averageMs": null,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1000,
+      "injectedWorkerFailures": 0,
+      "duplicateExecutionFrequency": 0,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2013,
+          "rollbacks": 0,
+          "blocksRead": 4,
+          "blocksHit": 214725,
+          "tuplesReturned": 46149,
+          "tuplesFetched": 37577,
+          "tuplesInserted": 4000,
+          "tuplesUpdated": 4000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 1,
+        "applicationPoolOpenPeak": 25,
+        "dockerCpu": {
+          "available": true,
+          "samples": 11,
+          "averagePercent": 28.556,
+          "maximumPercent": 50.77
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "workers-10",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 10,
+        "injectedFailureRate": 0,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1328.148,
+      "measuredDurationMs": 2915.263,
+      "taskThroughputPerSecond": 343.022,
+      "claimLatency": {
+        "count": 1000,
+        "minimumMs": 7.989,
+        "averageMs": 11.273,
+        "p50Ms": 11.009,
+        "p95Ms": 13.396,
+        "p99Ms": 22.088,
+        "maximumMs": 32.356
+      },
+      "recoveryLatency": {
+        "count": 0,
+        "minimumMs": null,
+        "averageMs": null,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1000,
+      "injectedWorkerFailures": 0,
+      "duplicateExecutionFrequency": 0,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2036,
+          "rollbacks": 0,
+          "blocksRead": 6,
+          "blocksHit": 243295,
+          "tuplesReturned": 66567,
+          "tuplesFetched": 51885,
+          "tuplesInserted": 4000,
+          "tuplesUpdated": 4000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 10,
+        "applicationPoolOpenPeak": 25,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 243.09,
+          "maximumPercent": 269.54
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "workers-50",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 50,
+        "injectedFailureRate": 0,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1218.458,
+      "measuredDurationMs": 2592.612,
+      "taskThroughputPerSecond": 385.711,
+      "claimLatency": {
+        "count": 1000,
+        "minimumMs": 23.323,
+        "averageMs": 47.292,
+        "p50Ms": 43.208,
+        "p95Ms": 64.51,
+        "p99Ms": 169.418,
+        "maximumMs": 183.183
+      },
+      "recoveryLatency": {
+        "count": 0,
+        "minimumMs": null,
+        "averageMs": null,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1000,
+      "injectedWorkerFailures": 0,
+      "duplicateExecutionFrequency": 0,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2266,
+          "rollbacks": 0,
+          "blocksRead": 4,
+          "blocksHit": 412358,
+          "tuplesReturned": 167759,
+          "tuplesFetched": 138347,
+          "tuplesInserted": 4000,
+          "tuplesUpdated": 4000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 50,
+        "applicationPoolOpenPeak": 50,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 312.36,
+          "maximumPercent": 439.71
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "workers-100",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 100,
+        "injectedFailureRate": 0,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1223.921,
+      "measuredDurationMs": 2704.403,
+      "taskThroughputPerSecond": 369.767,
+      "claimLatency": {
+        "count": 1000,
+        "minimumMs": 71.054,
+        "averageMs": 97.61,
+        "p50Ms": 81.396,
+        "p95Ms": 149.81,
+        "p99Ms": 329.532,
+        "maximumMs": 354.389
+      },
+      "recoveryLatency": {
+        "count": 0,
+        "minimumMs": null,
+        "averageMs": null,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1000,
+      "injectedWorkerFailures": 0,
+      "duplicateExecutionFrequency": 0,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2513,
+          "rollbacks": 0,
+          "blocksRead": 4,
+          "blocksHit": 519422,
+          "tuplesReturned": 253584,
+          "tuplesFetched": 189057,
+          "tuplesInserted": 4000,
+          "tuplesUpdated": 4000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 90,
+        "applicationPoolOpenPeak": 90,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 364.67,
+          "maximumPercent": 502.26
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "volume-1000",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 50,
+        "injectedFailureRate": 0,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1229.283,
+      "measuredDurationMs": 2493.019,
+      "taskThroughputPerSecond": 401.12,
+      "claimLatency": {
+        "count": 1000,
+        "minimumMs": 30.893,
+        "averageMs": 45.815,
+        "p50Ms": 43.859,
+        "p95Ms": 63.258,
+        "p99Ms": 72.391,
+        "maximumMs": 81.454
+      },
+      "recoveryLatency": {
+        "count": 0,
+        "minimumMs": null,
+        "averageMs": null,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1000,
+      "injectedWorkerFailures": 0,
+      "duplicateExecutionFrequency": 0,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2175,
+          "rollbacks": 0,
+          "blocksRead": 4,
+          "blocksHit": 399791,
+          "tuplesReturned": 159214,
+          "tuplesFetched": 145217,
+          "tuplesInserted": 4000,
+          "tuplesUpdated": 4000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 50,
+        "applicationPoolOpenPeak": 90,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 258.485,
+          "maximumPercent": 368.17
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "volume-10000",
+      "configuration": {
+        "tasks": 10000,
+        "workers": 50,
+        "injectedFailureRate": 0,
+        "seed": 20260824
+      },
+      "setupDurationMs": 12916.45,
+      "measuredDurationMs": 25770.809,
+      "taskThroughputPerSecond": 388.036,
+      "claimLatency": {
+        "count": 10000,
+        "minimumMs": 33.366,
+        "averageMs": 45.971,
+        "p50Ms": 44.863,
+        "p95Ms": 53.735,
+        "p99Ms": 67.182,
+        "maximumMs": 163.589
+      },
+      "recoveryLatency": {
+        "count": 0,
+        "minimumMs": null,
+        "averageMs": null,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      },
+      "completedTasks": 10000,
+      "totalClaims": 10000,
+      "injectedWorkerFailures": 0,
+      "duplicateExecutionFrequency": 0,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 20293,
+          "rollbacks": 0,
+          "blocksRead": 7,
+          "blocksHit": 4176174,
+          "tuplesReturned": 1574835,
+          "tuplesFetched": 1245376,
+          "tuplesInserted": 40000,
+          "tuplesUpdated": 40000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 50,
+        "applicationPoolOpenPeak": 50,
+        "dockerCpu": {
+          "available": true,
+          "samples": 14,
+          "averagePercent": 353.669,
+          "maximumPercent": 454.05
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "failures-0pct",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 50,
+        "injectedFailureRate": 0,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1231.587,
+      "measuredDurationMs": 2510.848,
+      "taskThroughputPerSecond": 398.272,
+      "claimLatency": {
+        "count": 1000,
+        "minimumMs": 34.767,
+        "averageMs": 46.472,
+        "p50Ms": 45.573,
+        "p95Ms": 59.694,
+        "p99Ms": 65.379,
+        "maximumMs": 66.766
+      },
+      "recoveryLatency": {
+        "count": 0,
+        "minimumMs": null,
+        "averageMs": null,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1000,
+      "injectedWorkerFailures": 0,
+      "duplicateExecutionFrequency": 0,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2144,
+          "rollbacks": 0,
+          "blocksRead": 4,
+          "blocksHit": 408545,
+          "tuplesReturned": 162707,
+          "tuplesFetched": 146740,
+          "tuplesInserted": 4000,
+          "tuplesUpdated": 4000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 50,
+        "applicationPoolOpenPeak": 50,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 275.025,
+          "maximumPercent": 390.14
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "failures-1pct",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 50,
+        "injectedFailureRate": 0.01,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1301.003,
+      "measuredDurationMs": 2660.256,
+      "taskThroughputPerSecond": 375.904,
+      "claimLatency": {
+        "count": 1010,
+        "minimumMs": 37.813,
+        "averageMs": 45.535,
+        "p50Ms": 44.65,
+        "p95Ms": 55.334,
+        "p99Ms": 62.703,
+        "maximumMs": 69.461
+      },
+      "recoveryLatency": {
+        "count": 10,
+        "minimumMs": 44.453,
+        "averageMs": 50.041,
+        "p50Ms": 46.38,
+        "p95Ms": 59.754,
+        "p99Ms": 59.754,
+        "maximumMs": 59.754
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1010,
+      "injectedWorkerFailures": 10,
+      "duplicateExecutionFrequency": 0.01,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2336,
+          "rollbacks": 0,
+          "blocksRead": 5,
+          "blocksHit": 412072,
+          "tuplesReturned": 162687,
+          "tuplesFetched": 144893,
+          "tuplesInserted": 4040,
+          "tuplesUpdated": 4040,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 50,
+        "applicationPoolOpenPeak": 50,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 299.46,
+          "maximumPercent": 372.26
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "failures-5pct",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 50,
+        "injectedFailureRate": 0.05,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1246.922,
+      "measuredDurationMs": 2639.367,
+      "taskThroughputPerSecond": 378.879,
+      "claimLatency": {
+        "count": 1050,
+        "minimumMs": 36.832,
+        "averageMs": 45.305,
+        "p50Ms": 44.441,
+        "p95Ms": 56.793,
+        "p99Ms": 63.406,
+        "maximumMs": 67.117
+      },
+      "recoveryLatency": {
+        "count": 50,
+        "minimumMs": 43.852,
+        "averageMs": 48.171,
+        "p50Ms": 47.507,
+        "p95Ms": 51.761,
+        "p99Ms": 67.345,
+        "maximumMs": 67.345
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1050,
+      "injectedWorkerFailures": 50,
+      "duplicateExecutionFrequency": 0.05,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2336,
+          "rollbacks": 0,
+          "blocksRead": 5,
+          "blocksHit": 412616,
+          "tuplesReturned": 168513,
+          "tuplesFetched": 140606,
+          "tuplesInserted": 4200,
+          "tuplesUpdated": 4200,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 50,
+        "applicationPoolOpenPeak": 50,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 226.305,
+          "maximumPercent": 371.14
+        }
+      }
+    },
+    {
+      "kind": "task-processing",
+      "label": "failures-20pct",
+      "configuration": {
+        "tasks": 1000,
+        "workers": 50,
+        "injectedFailureRate": 0.2,
+        "seed": 20260824
+      },
+      "setupDurationMs": 1215.786,
+      "measuredDurationMs": 2975.314,
+      "taskThroughputPerSecond": 336.099,
+      "claimLatency": {
+        "count": 1200,
+        "minimumMs": 35.292,
+        "averageMs": 43.415,
+        "p50Ms": 42.845,
+        "p95Ms": 49.423,
+        "p99Ms": 58.851,
+        "maximumMs": 64.413
+      },
+      "recoveryLatency": {
+        "count": 200,
+        "minimumMs": 41.525,
+        "averageMs": 47.435,
+        "p50Ms": 46.963,
+        "p95Ms": 52.434,
+        "p99Ms": 63.709,
+        "maximumMs": 68.589
+      },
+      "completedTasks": 1000,
+      "totalClaims": 1200,
+      "injectedWorkerFailures": 200,
+      "duplicateExecutionFrequency": 0.2,
+      "unexpectedDuplicateExecutions": 0,
+      "database": {
+        "counters": {
+          "commits": 2960,
+          "rollbacks": 0,
+          "blocksRead": 7,
+          "blocksHit": 484900,
+          "tuplesReturned": 203439,
+          "tuplesFetched": 159925,
+          "tuplesInserted": 4800,
+          "tuplesUpdated": 4800,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 50,
+        "applicationPoolOpenPeak": 50,
+        "dockerCpu": {
+          "available": true,
+          "samples": 2,
+          "averagePercent": 361.34,
+          "maximumPercent": 378
+        }
+      }
+    },
+    {
+      "kind": "retry-scheduler",
+      "label": "retry-scheduler",
+      "configuration": {
+        "tasks": 1000,
+        "schedulerWorkers": 10,
+        "batchSize": 100
+      },
+      "measuredDurationMs": 340.16,
+      "schedulerThroughputPerSecond": 2939.794,
+      "schedulerCallLatency": {
+        "count": 19,
+        "minimumMs": 3.844,
+        "averageMs": 174.049,
+        "p50Ms": 309.79,
+        "p95Ms": 334.861,
+        "p99Ms": 334.861,
+        "maximumMs": 334.861
+      },
+      "promotedTasks": 1000,
+      "duplicatePromotions": 0,
+      "database": {
+        "counters": {
+          "commits": 41,
+          "rollbacks": 0,
+          "blocksRead": 0,
+          "blocksHit": 77405,
+          "tuplesReturned": 40947,
+          "tuplesFetched": 28476,
+          "tuplesInserted": 1000,
+          "tuplesUpdated": 1000,
+          "tuplesDeleted": 0
+        },
+        "applicationPoolActivePeak": 10,
+        "applicationPoolOpenPeak": 10,
+        "dockerCpu": {
+          "available": true,
+          "samples": 1,
+          "averagePercent": 2.72,
+          "maximumPercent": 2.72
+        }
+      }
+    }
+  ]
+}

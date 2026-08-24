@@ -1,0 +1,32 @@
+{
+  "name": "durable-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.19.0",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "dev": "pnpm --filter @durable-engine/api dev",
+    "start": "pnpm --filter @durable-engine/api start",
+    "test": "vitest run --exclude tests/integration/**",
+    "test:integration": "vitest run tests/integration",
+    "test:all": "vitest run",
+    "bench:smoke": "tsx benchmarks/run.ts --profile smoke",
+    "bench": "tsx benchmarks/run.ts --profile standard",
+    "bench:full": "tsx benchmarks/run.ts --profile full",
+    "db:migrate": "tsx packages/postgres/src/migrate-cli.ts",
+    "recover": "pnpm --filter @durable-engine/api recover",
+    "schedule": "pnpm --filter @durable-engine/api schedule",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "@types/node": "^24.3.0",
+    "@types/pg": "^8.15.5",
+    "eslint": "^9.35.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.41.0",
+    "vitest": "^3.2.4"
+  }
+}

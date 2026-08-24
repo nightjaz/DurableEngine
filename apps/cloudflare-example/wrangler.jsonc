@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "durable-engine-executor",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-04",
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "replace-with-your-hyperdrive-id"
+    }
+  ]
+}

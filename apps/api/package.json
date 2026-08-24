@@ -1,0 +1,20 @@
+{
+  "name": "@durable-engine/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "recover": "tsx src/recover-once.ts",
+    "schedule": "tsx src/schedule-once.ts"
+  },
+  "dependencies": {
+    "@durable-engine/core": "workspace:*",
+    "@durable-engine/examples": "workspace:*",
+    "@durable-engine/executor-http": "workspace:*",
+    "@durable-engine/postgres": "workspace:*",
+    "fastify": "^5.5.0",
+    "pg": "^8.16.3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@durable-engine/vercel-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@durable-engine/core": "workspace:*",
+    "@durable-engine/examples": "workspace:*",
+    "@durable-engine/executor-vercel": "workspace:*",
+    "@durable-engine/postgres": "workspace:*"
+  }
+}

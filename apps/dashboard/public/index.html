@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Read-only operations console for Durable Engine workflows." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Durable Engine" />
+    <meta property="og:description" content="Serverless workflow operations" />
+    <meta property="og:image" content="__DASHBOARD_ORIGIN__/dashboard/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Durable Engine" />
+    <meta name="twitter:description" content="Serverless workflow operations" />
+    <meta name="twitter:image" content="__DASHBOARD_ORIGIN__/dashboard/og.png" />
+    <title>Durable Engine — Operations</title>
+    <link rel="stylesheet" href="/dashboard/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#/overview" aria-label="Durable Engine overview">
+          <span class="brand-mark">DE</span>
+          <span><strong>Durable</strong><small>operations</small></span>
+        </a>
+        <nav class="nav" aria-label="Dashboard navigation">
+          <a class="active" data-route="overview" href="#/overview"><span>01</span>Overview</a>
+          <a data-route="workflows" href="#/workflows"><span>02</span>Workflows</a>
+          <a data-route="executions" href="#/executions"><span>03</span>Executions</a>
+          <a data-route="failed" href="#/failed"><span>04</span>Failed</a>
+          <a data-route="executors" href="#/executors"><span>05</span>Executors</a>
+        </nav>
+        <div class="system-card">
+          <span class="pulse"></span>
+          <div><strong>System online</strong><small>PostgreSQL connected</small></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="routeEyebrow">CONTROL ROOM / OVERVIEW</p>
+            <h1 id="routeTitle">Workflow operations</h1>
+          </div>
+          <div class="top-actions">
+            <span class="live" id="connectionState"><i></i>STANDBY</span>
+            <button type="button" id="refreshButton">Refresh</button>
+            <button type="button" id="tokenButton">Connect token</button>
+          </div>
+        </header>
+
+        <div id="notice" class="notice" role="status" hidden></div>
+        <div id="view" aria-live="polite">
+          <section class="metric-grid" aria-label="Workflow status summary">
+            <article class="metric primary"><span>Active executions</span><strong>—</strong><small>Awaiting connection</small></article>
+            <article class="metric"><span>Waiting</span><strong>—</strong><small>Timers and events</small></article>
+            <article class="metric"><span>Completed</span><strong>—</strong><small>Durably committed</small></article>
+            <article class="metric danger"><span>Failed</span><strong>—</strong><small>Needs investigation</small></article>
+          </section>
+          <section class="panel preview-panel">
+            <div class="panel-heading"><div><p class="eyebrow">LATEST ACTIVITY</p><h2>Recent executions</h2></div></div>
+            <div class="empty-state">Connect an internal token to load live operational data.</div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <dialog id="tokenDialog">
+      <form method="dialog" id="tokenForm">
+        <p class="eyebrow">AUTHENTICATED READ ACCESS</p>
+        <h2>Connect operations token</h2>
+        <p>The token stays in this browser tab and is sent only to this engine.</p>
+        <label for="tokenInput">Internal API token</label>
+        <input id="tokenInput" name="token" type="password" minlength="32" autocomplete="off" required />
+        <div class="dialog-actions"><button value="cancel">Cancel</button><button class="primary-button" value="connect">Connect</button></div>
+      </form>
+    </dialog>
+    <script src="/dashboard/app.js" defer></script>
+  </body>
+</html>
